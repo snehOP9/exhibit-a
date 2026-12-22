@@ -7,10 +7,12 @@ services:
     plan: free
     autoDeployTrigger: "off"
     healthCheckPath: /api/v1/health
-    dockerCommand: sh -c 'alembic -c apps/api/alembic.ini upgrade head && exec uvicorn app.main:app --host 0.0.0.0 --port "$PORT" --no-access-log'
+    dockerCommand: sh apps/api/start.sh
     envVars:
       - key: ENVIRONMENT
         value: production
+      - key: VERSION
+        value: "1.1.0"
       - key: FRONTEND_ORIGIN
         value: https://exhibit-a-snehraunak.vercel.app
       - key: MAIL_PROVIDER
