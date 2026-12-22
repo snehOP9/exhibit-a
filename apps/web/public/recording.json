@@ -1,0 +1,1485 @@
+{
+  "number": "EX-0003",
+  "events": [
+    {
+      "id": "148b0702-b5fa-498e-9e67-7c0d376aec34",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 1,
+      "type": "trial.queued",
+      "stage": null,
+      "agent": "system",
+      "ts": "2026-12-22T17:26:38.278+00:00",
+      "payload": {
+        "model": {
+          "id": "520e8e69-ea7b-5699-a529-dfb9bacbde7a",
+          "name": "exhibit-a-aware",
+          "stage": "production",
+          "version": "1.1.0",
+          "schema_hash": "e0e771e043776b7b3a1a24d86d0aa1a63bdd23fda308e01633d3efd2efd65b81"
+        },
+        "trial_kind": "original"
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "d763e762-f039-4360-8193-ff80fd2d513f",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 2,
+      "type": "stage.started",
+      "stage": "intake",
+      "agent": "system",
+      "ts": "2026-12-22T17:26:38.283+00:00",
+      "payload": {
+        "stage": "intake"
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "2b0c889a-6f3b-4a68-8f38-98b5290667ab",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 3,
+      "type": "stage.completed",
+      "stage": "intake",
+      "agent": "system",
+      "ts": "2026-12-22T17:26:38.298+00:00",
+      "payload": {
+        "stage": "intake",
+        "duration_ms": 162,
+        "output_summary": {
+          "schema_hash": "e0e771e043776b7b3a1a24d86d0aa1a63bdd23fda308e01633d3efd2efd65b81"
+        }
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "8013523f-dff1-4794-9ed2-03268c652e10",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 4,
+      "type": "trial.started",
+      "stage": null,
+      "agent": "system",
+      "ts": "2026-12-22T17:26:38.531+00:00",
+      "payload": {
+        "deadline_seconds": 120
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "a0347ab0-f806-49b4-8050-99218e737477",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 5,
+      "type": "stage.started",
+      "stage": "ruling",
+      "agent": "system",
+      "ts": "2026-12-22T17:26:39.531+00:00",
+      "payload": {
+        "stage": "ruling"
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "cef5287f-a679-49d4-a4d8-099192c13794",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 6,
+      "type": "stage.completed",
+      "stage": "ruling",
+      "agent": "system",
+      "ts": "2026-12-22T17:26:39.595+00:00",
+      "payload": {
+        "stage": "ruling",
+        "duration_ms": 44,
+        "output_summary": {
+          "decision": "declined",
+          "threshold": 0.5,
+          "uncertain": false,
+          "model_name": "exhibit-a-aware",
+          "probability": 0.41437125748502995,
+          "schema_hash": "e0e771e043776b7b3a1a24d86d0aa1a63bdd23fda308e01633d3efd2efd65b81",
+          "interval_low": 0.35110831323592,
+          "interval_high": 0.46822947000582416,
+          "model_version": "1.1.0",
+          "unseen_category": false
+        }
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "ab623410-40fa-4f1e-9edb-2a0296cfeed0",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 7,
+      "type": "stage.started",
+      "stage": "prosecution",
+      "agent": "prosecutor",
+      "ts": "2026-12-22T17:26:39.612+00:00",
+      "payload": {
+        "stage": "prosecution"
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "c4890b07-fc7b-4f86-bae7-c2a1086981a3",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 8,
+      "type": "evidence.added",
+      "stage": "prosecution",
+      "agent": "prosecutor",
+      "ts": "2026-12-22T17:26:40.178+00:00",
+      "payload": {
+        "data": {
+          "effort": 0.29734285714285713,
+          "changes": [
+            {
+              "new": 866976,
+              "old": 1200000,
+              "feature": "loan_amount"
+            }
+          ],
+          "realism": "Realistic",
+          "probability": 0.5074626865671642
+        },
+        "rank": 1,
+        "evidence_type": "counterfactual"
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "96b1e790-a15e-4739-bc3a-02f2e46db7fb",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 9,
+      "type": "evidence.added",
+      "stage": "prosecution",
+      "agent": "prosecutor",
+      "ts": "2026-12-22T17:26:40.180+00:00",
+      "payload": {
+        "data": {
+          "effort": 0.3321401515151515,
+          "changes": [
+            {
+              "new": 687685,
+              "old": 600000,
+              "feature": "annual_income"
+            }
+          ],
+          "realism": "Realistic",
+          "probability": 0.5118110236220472
+        },
+        "rank": 2,
+        "evidence_type": "counterfactual"
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "18b27f4d-63e2-41b3-b8e8-e5017968c64e",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 10,
+      "type": "evidence.added",
+      "stage": "prosecution",
+      "agent": "prosecutor",
+      "ts": "2026-12-22T17:26:40.184+00:00",
+      "payload": {
+        "data": {
+          "effort": 0.4379241071428571,
+          "changes": [
+            {
+              "new": 709525,
+              "old": 1200000,
+              "feature": "loan_amount"
+            }
+          ],
+          "realism": "Realistic",
+          "probability": 0.5137254901960783
+        },
+        "rank": 3,
+        "evidence_type": "counterfactual"
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "29dda6b6-d10c-4ec4-a9c2-a83e21b5ac09",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 11,
+      "type": "stage.completed",
+      "stage": "prosecution",
+      "agent": "prosecutor",
+      "ts": "2026-12-22T17:26:40.186+00:00",
+      "payload": {
+        "stage": "prosecution",
+        "duration_ms": 551,
+        "output_summary": {
+          "note": "Finite search of up to 2,000 candidates.",
+          "counterfactuals": [
+            {
+              "effort": 0.29734285714285713,
+              "changes": [
+                {
+                  "new": 866976,
+                  "old": 1200000,
+                  "feature": "loan_amount"
+                }
+              ],
+              "realism": "Realistic",
+              "probability": 0.5074626865671642
+            },
+            {
+              "effort": 0.3321401515151515,
+              "changes": [
+                {
+                  "new": 687685,
+                  "old": 600000,
+                  "feature": "annual_income"
+                }
+              ],
+              "realism": "Realistic",
+              "probability": 0.5118110236220472
+            },
+            {
+              "effort": 0.4379241071428571,
+              "changes": [
+                {
+                  "new": 709525,
+                  "old": 1200000,
+                  "feature": "loan_amount"
+                }
+              ],
+              "realism": "Realistic",
+              "probability": 0.5137254901960783
+            }
+          ],
+          "realistic_count": 3
+        }
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "ba93239c-9b49-441c-8d3e-c9b73f76ff51",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 12,
+      "type": "stage.started",
+      "stage": "defense",
+      "agent": "defense",
+      "ts": "2026-12-22T17:26:40.222+00:00",
+      "payload": {
+        "stage": "defense"
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "78c4dd85-f754-4adb-9cac-424517936546",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 13,
+      "type": "narration.completed",
+      "stage": "prosecution",
+      "agent": "prosecutor",
+      "ts": "2026-12-22T17:26:40.252+00:00",
+      "payload": {
+        "text": "I found 3 realistic path(s). The first includes changing Loan amount from 1200000 to 866976. The resulting probability is 50.7%.",
+        "agent": "prosecutor",
+        "source": "template",
+        "tokens": 0,
+        "validation": "disabled",
+        "word_count": 20
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "88ca15b8-f990-4ad6-b7e1-19b75b9f26f0",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 14,
+      "type": "evidence.added",
+      "stage": "defense",
+      "agent": "defense",
+      "ts": "2026-12-22T17:26:40.451+00:00",
+      "payload": {
+        "data": {
+          "lime": {
+            "weights": [
+              {
+                "weight": 0.24781740613684242,
+                "feature": "annual_income"
+              },
+              {
+                "weight": -0.11974528977712989,
+                "feature": "loan_amount"
+              },
+              {
+                "weight": -0.06069312779270645,
+                "feature": "existing_debt"
+              },
+              {
+                "weight": -0.021498150825860884,
+                "feature": "late_payments_12m"
+              },
+              {
+                "weight": 0.013358554548418609,
+                "feature": "sex"
+              },
+              {
+                "weight": -0.01214560062923678,
+                "feature": "region"
+              },
+              {
+                "weight": -0.00916473291810296,
+                "feature": "loan_term_months"
+              },
+              {
+                "weight": -0.0041401647214525114,
+                "feature": "loan_purpose"
+              }
+            ]
+          },
+          "shap": {
+            "base": -0.6420258622628268,
+            "final": -0.3363842175289372,
+            "other": -0.1419935895015297,
+            "method": "tree_path_dependent",
+            "contributions": [
+              {
+                "value": 1200000,
+                "feature": "loan_amount",
+                "contribution": 0.21628212915170716
+              },
+              {
+                "value": 0,
+                "feature": "late_payments_12m",
+                "contribution": 0.1693518601443269
+              },
+              {
+                "value": 600000,
+                "feature": "annual_income",
+                "contribution": 0.06690758933640459
+              },
+              {
+                "value": "south",
+                "feature": "region",
+                "contribution": -0.04856237042529595
+              },
+              {
+                "value": "G1",
+                "feature": "group",
+                "contribution": 0.04365602602827786
+              }
+            ],
+            "base_uncalibrated": 0.34478873414369876,
+            "final_uncalibrated": 0.41668806035294653
+          },
+          "agreement": 0.2,
+          "credibility": "low",
+          "agreement_version": 1
+        },
+        "rank": 1,
+        "evidence_type": "attribution"
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "4be4b526-ccdb-4989-ba0d-7c8ee06cd835",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 15,
+      "type": "stage.completed",
+      "stage": "defense",
+      "agent": "defense",
+      "ts": "2026-12-22T17:26:40.453+00:00",
+      "payload": {
+        "stage": "defense",
+        "duration_ms": 206,
+        "output_summary": {
+          "lime": {
+            "weights": [
+              {
+                "weight": 0.24781740613684242,
+                "feature": "annual_income"
+              },
+              {
+                "weight": -0.11974528977712989,
+                "feature": "loan_amount"
+              },
+              {
+                "weight": -0.06069312779270645,
+                "feature": "existing_debt"
+              },
+              {
+                "weight": -0.021498150825860884,
+                "feature": "late_payments_12m"
+              },
+              {
+                "weight": 0.013358554548418609,
+                "feature": "sex"
+              },
+              {
+                "weight": -0.01214560062923678,
+                "feature": "region"
+              },
+              {
+                "weight": -0.00916473291810296,
+                "feature": "loan_term_months"
+              },
+              {
+                "weight": -0.0041401647214525114,
+                "feature": "loan_purpose"
+              }
+            ]
+          },
+          "shap": {
+            "base": -0.6420258622628268,
+            "final": -0.3363842175289372,
+            "other": -0.1419935895015297,
+            "method": "tree_path_dependent",
+            "contributions": [
+              {
+                "value": 1200000,
+                "feature": "loan_amount",
+                "contribution": 0.21628212915170716
+              },
+              {
+                "value": 0,
+                "feature": "late_payments_12m",
+                "contribution": 0.1693518601443269
+              },
+              {
+                "value": 600000,
+                "feature": "annual_income",
+                "contribution": 0.06690758933640459
+              },
+              {
+                "value": "south",
+                "feature": "region",
+                "contribution": -0.04856237042529595
+              },
+              {
+                "value": "G1",
+                "feature": "group",
+                "contribution": 0.04365602602827786
+              }
+            ],
+            "base_uncalibrated": 0.34478873414369876,
+            "final_uncalibrated": 0.41668806035294653
+          },
+          "agreement": 0.2,
+          "credibility": "low",
+          "agreement_version": 1
+        }
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "10cd6b3e-56db-4991-95a5-2fea16c5bd67",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 16,
+      "type": "stage.started",
+      "stage": "expert",
+      "agent": "expert",
+      "ts": "2026-12-22T17:26:40.465+00:00",
+      "payload": {
+        "stage": "expert"
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "cecd769a-7edd-40c4-adb6-7d32c188a389",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 17,
+      "type": "narration.completed",
+      "stage": "defense",
+      "agent": "defense",
+      "ts": "2026-12-22T17:26:40.497+00:00",
+      "payload": {
+        "text": "The leading factor is Loan amount (+0.216 log-odds). Agreement is 0.2. Attribution credibility is low.",
+        "agent": "defense",
+        "source": "template",
+        "tokens": 0,
+        "validation": "disabled",
+        "word_count": 15
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "43ec4891-31d4-4df1-89b2-682773e8ff11",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 18,
+      "type": "evidence.added",
+      "stage": "expert",
+      "agent": "expert",
+      "ts": "2026-12-22T17:26:40.575+00:00",
+      "payload": {
+        "data": {
+          "dpd": 0.0573170731707317,
+          "eod": 0.10294117647058826,
+          "groups": [
+            {
+              "n": 82,
+              "tpr": 0.3,
+              "name": "18–29",
+              "interval": [
+                0.12774390243902442,
+                0.3048780487804878
+              ],
+              "positives": 20,
+              "tpr_interval": [
+                0.11764705882352941,
+                0.5263157894736842
+              ],
+              "selection_rate": 0.2073170731707317
+            },
+            {
+              "n": 133,
+              "tpr": 0.25,
+              "name": "30–39",
+              "interval": [
+                0.09774436090225563,
+                0.21447368421052612
+              ],
+              "positives": 36,
+              "tpr_interval": [
+                0.11261904761904762,
+                0.4
+              ],
+              "selection_rate": 0.15789473684210525
+            },
+            {
+              "n": 119,
+              "tpr": 0.34146341463414637,
+              "name": "40–49",
+              "interval": [
+                0.10084033613445378,
+                0.25210084033613445
+              ],
+              "positives": 41,
+              "tpr_interval": [
+                0.18295454545454545,
+                0.49534313725490176
+              ],
+              "selection_rate": 0.17647058823529413
+            },
+            {
+              "n": 60,
+              "tpr": 0.35294117647058826,
+              "name": "50–64",
+              "interval": [
+                0.06666666666666667,
+                0.25
+              ],
+              "positives": 17,
+              "tpr_interval": [
+                0.14285714285714285,
+                0.592083333333333
+              ],
+              "selection_rate": 0.15
+            },
+            {
+              "n": 6,
+              "tpr": null,
+              "name": "65–80",
+              "interval": null,
+              "positives": 3,
+              "selection_rate": null
+            }
+          ],
+          "status": "Within tolerance",
+          "di_ratio": 0.7235294117647059,
+          "material": false,
+          "attribute": "age_band",
+          "di_interval": [
+            0.2706276260504202,
+            0.8773716153127916
+          ],
+          "four_fifths": true,
+          "dpd_interval": [
+            0.024720058755209405,
+            0.19488266038122562
+          ],
+          "eod_interval": [
+            0.06157586503331183,
+            0.4182056590752241
+          ],
+          "insufficient_groups": [
+            "65–80"
+          ]
+        },
+        "rank": 1,
+        "evidence_type": "fairness"
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "b87a9d6e-84fc-45d4-b86f-f7f8d4a08ec4",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 19,
+      "type": "evidence.added",
+      "stage": "expert",
+      "agent": "expert",
+      "ts": "2026-12-22T17:26:40.578+00:00",
+      "payload": {
+        "data": {
+          "dpd": 0.0364124597207304,
+          "eod": 0.0665584415584416,
+          "groups": [
+            {
+              "n": 196,
+              "tpr": 0.2727272727272727,
+              "name": "female",
+              "interval": [
+                0.10204081632653061,
+                0.20918367346938777
+              ],
+              "positives": 55,
+              "tpr_interval": [
+                0.15517241379310345,
+                0.3954545454545454
+              ],
+              "selection_rate": 0.15306122448979592
+            },
+            {
+              "n": 190,
+              "tpr": 0.3392857142857143,
+              "name": "male",
+              "interval": [
+                0.1368421052631579,
+                0.24736842105263157
+              ],
+              "positives": 56,
+              "tpr_interval": [
+                0.2192064714946071,
+                0.4595327868852459
+              ],
+              "selection_rate": 0.18947368421052632
+            },
+            {
+              "n": 14,
+              "tpr": null,
+              "name": "non_binary",
+              "interval": null,
+              "positives": 6,
+              "selection_rate": null
+            },
+            {
+              "n": 0,
+              "tpr": null,
+              "name": "prefer_not_to_say",
+              "interval": null,
+              "positives": 0,
+              "selection_rate": null
+            }
+          ],
+          "status": "Within tolerance",
+          "di_ratio": 0.8078231292517006,
+          "material": false,
+          "attribute": "sex",
+          "di_interval": [
+            0.48959237950499346,
+            0.997563725490196
+          ],
+          "four_fifths": false,
+          "dpd_interval": [
+            0.0004014500537056918,
+            0.11336600429645541
+          ],
+          "eod_interval": [
+            0.004382810585640772,
+            0.2478927404295051
+          ],
+          "insufficient_groups": [
+            "non_binary",
+            "prefer_not_to_say"
+          ]
+        },
+        "rank": 2,
+        "evidence_type": "fairness"
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "0201da0c-0669-444b-b10f-f71b3e8a5f73",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 20,
+      "type": "evidence.added",
+      "stage": "expert",
+      "agent": "expert",
+      "ts": "2026-12-22T17:26:40.580+00:00",
+      "payload": {
+        "data": {
+          "dpd": 0.0924731182795699,
+          "eod": 0.2543859649122807,
+          "groups": [
+            {
+              "n": 172,
+              "tpr": 0.30612244897959184,
+              "name": "G1",
+              "interval": [
+                0.12790697674418605,
+                0.25
+              ],
+              "positives": 49,
+              "tpr_interval": [
+                0.17520833333333333,
+                0.42986453201970437
+              ],
+              "selection_rate": 0.18604651162790697
+            },
+            {
+              "n": 135,
+              "tpr": 0.42105263157894735,
+              "name": "G2",
+              "interval": [
+                0.14074074074074075,
+                0.26666666666666666
+              ],
+              "positives": 38,
+              "tpr_interval": [
+                0.2727272727272727,
+                0.5675675675675675
+              ],
+              "selection_rate": 0.2
+            },
+            {
+              "n": 93,
+              "tpr": 0.16666666666666666,
+              "name": "G3",
+              "interval": [
+                0.053763440860215055,
+                0.1827956989247312
+              ],
+              "positives": 30,
+              "tpr_interval": [
+                0.04935975609756098,
+                0.33936781609195377
+              ],
+              "selection_rate": 0.10752688172043011
+            }
+          ],
+          "status": "Within tolerance",
+          "di_ratio": 0.5376344086021505,
+          "material": false,
+          "attribute": "group",
+          "di_interval": [
+            0.2302898998439126,
+            0.8495771039857062
+          ],
+          "four_fifths": true,
+          "dpd_interval": [
+            0.027544802867383516,
+            0.1885419618793587
+          ],
+          "eod_interval": [
+            0.08241550116550117,
+            0.4536726413186369
+          ],
+          "insufficient_groups": []
+        },
+        "rank": 3,
+        "evidence_type": "fairness"
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "9ca324b0-b1d4-4ad5-a137-2edcaca6d386",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 21,
+      "type": "evidence.added",
+      "stage": "expert",
+      "agent": "expert",
+      "ts": "2026-12-22T17:26:40.582+00:00",
+      "payload": {
+        "data": {
+          "tested": [
+            {
+              "value": "18–29",
+              "decision": "declined",
+              "probability_delta": 0.0,
+              "out_of_plausibility": false
+            },
+            {
+              "value": "40–49",
+              "decision": "declined",
+              "probability_delta": 0.0,
+              "out_of_plausibility": false
+            },
+            {
+              "value": "50–64",
+              "decision": "declined",
+              "probability_delta": 0.0,
+              "out_of_plausibility": false
+            },
+            {
+              "value": "65–80",
+              "decision": "declined",
+              "probability_delta": 0.0,
+              "out_of_plausibility": false
+            }
+          ],
+          "changed": false,
+          "original": "30–39",
+          "attribute": "age_band",
+          "sensitivity": false,
+          "max_probability_delta": 0.0
+        },
+        "rank": 1,
+        "evidence_type": "flip"
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "3d1bd0e3-0027-4d3f-b206-8c3eeed6ccd6",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 22,
+      "type": "evidence.added",
+      "stage": "expert",
+      "agent": "expert",
+      "ts": "2026-12-22T17:26:40.585+00:00",
+      "payload": {
+        "data": {
+          "tested": [
+            {
+              "value": "male",
+              "decision": "declined",
+              "probability_delta": 0.0,
+              "out_of_plausibility": false
+            },
+            {
+              "value": "non_binary",
+              "decision": "declined",
+              "probability_delta": 0.0,
+              "out_of_plausibility": false
+            },
+            {
+              "value": "prefer_not_to_say",
+              "decision": "declined",
+              "probability_delta": 0.0,
+              "out_of_plausibility": false
+            }
+          ],
+          "changed": false,
+          "original": "female",
+          "attribute": "sex",
+          "sensitivity": false,
+          "max_probability_delta": 0.0
+        },
+        "rank": 2,
+        "evidence_type": "flip"
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "e3199b57-3727-4556-b15e-db401f0b7a39",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 23,
+      "type": "evidence.added",
+      "stage": "expert",
+      "agent": "expert",
+      "ts": "2026-12-22T17:26:40.588+00:00",
+      "payload": {
+        "data": {
+          "tested": [
+            {
+              "value": "G2",
+              "decision": "declined",
+              "probability_delta": 0.0,
+              "out_of_plausibility": false
+            },
+            {
+              "value": "G3",
+              "decision": "declined",
+              "probability_delta": -0.11116426040048177,
+              "out_of_plausibility": false
+            }
+          ],
+          "changed": false,
+          "original": "G1",
+          "attribute": "group",
+          "sensitivity": true,
+          "max_probability_delta": 0.11116426040048177
+        },
+        "rank": 3,
+        "evidence_type": "flip"
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "e624e526-f572-48f5-bb80-9c4ee2e644f0",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 24,
+      "type": "stage.completed",
+      "stage": "expert",
+      "agent": "expert",
+      "ts": "2026-12-22T17:26:40.590+00:00",
+      "payload": {
+        "stage": "expert",
+        "duration_ms": 94,
+        "output_summary": {
+          "flip": [
+            {
+              "tested": [
+                {
+                  "value": "18–29",
+                  "decision": "declined",
+                  "probability_delta": 0.0,
+                  "out_of_plausibility": false
+                },
+                {
+                  "value": "40–49",
+                  "decision": "declined",
+                  "probability_delta": 0.0,
+                  "out_of_plausibility": false
+                },
+                {
+                  "value": "50–64",
+                  "decision": "declined",
+                  "probability_delta": 0.0,
+                  "out_of_plausibility": false
+                },
+                {
+                  "value": "65–80",
+                  "decision": "declined",
+                  "probability_delta": 0.0,
+                  "out_of_plausibility": false
+                }
+              ],
+              "changed": false,
+              "original": "30–39",
+              "attribute": "age_band",
+              "sensitivity": false,
+              "max_probability_delta": 0.0
+            },
+            {
+              "tested": [
+                {
+                  "value": "male",
+                  "decision": "declined",
+                  "probability_delta": 0.0,
+                  "out_of_plausibility": false
+                },
+                {
+                  "value": "non_binary",
+                  "decision": "declined",
+                  "probability_delta": 0.0,
+                  "out_of_plausibility": false
+                },
+                {
+                  "value": "prefer_not_to_say",
+                  "decision": "declined",
+                  "probability_delta": 0.0,
+                  "out_of_plausibility": false
+                }
+              ],
+              "changed": false,
+              "original": "female",
+              "attribute": "sex",
+              "sensitivity": false,
+              "max_probability_delta": 0.0
+            },
+            {
+              "tested": [
+                {
+                  "value": "G2",
+                  "decision": "declined",
+                  "probability_delta": 0.0,
+                  "out_of_plausibility": false
+                },
+                {
+                  "value": "G3",
+                  "decision": "declined",
+                  "probability_delta": -0.11116426040048177,
+                  "out_of_plausibility": false
+                }
+              ],
+              "changed": false,
+              "original": "G1",
+              "attribute": "group",
+              "sensitivity": true,
+              "max_probability_delta": 0.11116426040048177
+            }
+          ],
+          "groups": [
+            {
+              "dpd": 0.0573170731707317,
+              "eod": 0.10294117647058826,
+              "groups": [
+                {
+                  "n": 82,
+                  "tpr": 0.3,
+                  "name": "18–29",
+                  "interval": [
+                    0.12774390243902442,
+                    0.3048780487804878
+                  ],
+                  "positives": 20,
+                  "tpr_interval": [
+                    0.11764705882352941,
+                    0.5263157894736842
+                  ],
+                  "selection_rate": 0.2073170731707317
+                },
+                {
+                  "n": 133,
+                  "tpr": 0.25,
+                  "name": "30–39",
+                  "interval": [
+                    0.09774436090225563,
+                    0.21447368421052612
+                  ],
+                  "positives": 36,
+                  "tpr_interval": [
+                    0.11261904761904762,
+                    0.4
+                  ],
+                  "selection_rate": 0.15789473684210525
+                },
+                {
+                  "n": 119,
+                  "tpr": 0.34146341463414637,
+                  "name": "40–49",
+                  "interval": [
+                    0.10084033613445378,
+                    0.25210084033613445
+                  ],
+                  "positives": 41,
+                  "tpr_interval": [
+                    0.18295454545454545,
+                    0.49534313725490176
+                  ],
+                  "selection_rate": 0.17647058823529413
+                },
+                {
+                  "n": 60,
+                  "tpr": 0.35294117647058826,
+                  "name": "50–64",
+                  "interval": [
+                    0.06666666666666667,
+                    0.25
+                  ],
+                  "positives": 17,
+                  "tpr_interval": [
+                    0.14285714285714285,
+                    0.592083333333333
+                  ],
+                  "selection_rate": 0.15
+                },
+                {
+                  "n": 6,
+                  "tpr": null,
+                  "name": "65–80",
+                  "interval": null,
+                  "positives": 3,
+                  "selection_rate": null
+                }
+              ],
+              "status": "Within tolerance",
+              "di_ratio": 0.7235294117647059,
+              "material": false,
+              "attribute": "age_band",
+              "di_interval": [
+                0.2706276260504202,
+                0.8773716153127916
+              ],
+              "four_fifths": true,
+              "dpd_interval": [
+                0.024720058755209405,
+                0.19488266038122562
+              ],
+              "eod_interval": [
+                0.06157586503331183,
+                0.4182056590752241
+              ],
+              "insufficient_groups": [
+                "65–80"
+              ]
+            },
+            {
+              "dpd": 0.0364124597207304,
+              "eod": 0.0665584415584416,
+              "groups": [
+                {
+                  "n": 196,
+                  "tpr": 0.2727272727272727,
+                  "name": "female",
+                  "interval": [
+                    0.10204081632653061,
+                    0.20918367346938777
+                  ],
+                  "positives": 55,
+                  "tpr_interval": [
+                    0.15517241379310345,
+                    0.3954545454545454
+                  ],
+                  "selection_rate": 0.15306122448979592
+                },
+                {
+                  "n": 190,
+                  "tpr": 0.3392857142857143,
+                  "name": "male",
+                  "interval": [
+                    0.1368421052631579,
+                    0.24736842105263157
+                  ],
+                  "positives": 56,
+                  "tpr_interval": [
+                    0.2192064714946071,
+                    0.4595327868852459
+                  ],
+                  "selection_rate": 0.18947368421052632
+                },
+                {
+                  "n": 14,
+                  "tpr": null,
+                  "name": "non_binary",
+                  "interval": null,
+                  "positives": 6,
+                  "selection_rate": null
+                },
+                {
+                  "n": 0,
+                  "tpr": null,
+                  "name": "prefer_not_to_say",
+                  "interval": null,
+                  "positives": 0,
+                  "selection_rate": null
+                }
+              ],
+              "status": "Within tolerance",
+              "di_ratio": 0.8078231292517006,
+              "material": false,
+              "attribute": "sex",
+              "di_interval": [
+                0.48959237950499346,
+                0.997563725490196
+              ],
+              "four_fifths": false,
+              "dpd_interval": [
+                0.0004014500537056918,
+                0.11336600429645541
+              ],
+              "eod_interval": [
+                0.004382810585640772,
+                0.2478927404295051
+              ],
+              "insufficient_groups": [
+                "non_binary",
+                "prefer_not_to_say"
+              ]
+            },
+            {
+              "dpd": 0.0924731182795699,
+              "eod": 0.2543859649122807,
+              "groups": [
+                {
+                  "n": 172,
+                  "tpr": 0.30612244897959184,
+                  "name": "G1",
+                  "interval": [
+                    0.12790697674418605,
+                    0.25
+                  ],
+                  "positives": 49,
+                  "tpr_interval": [
+                    0.17520833333333333,
+                    0.42986453201970437
+                  ],
+                  "selection_rate": 0.18604651162790697
+                },
+                {
+                  "n": 135,
+                  "tpr": 0.42105263157894735,
+                  "name": "G2",
+                  "interval": [
+                    0.14074074074074075,
+                    0.26666666666666666
+                  ],
+                  "positives": 38,
+                  "tpr_interval": [
+                    0.2727272727272727,
+                    0.5675675675675675
+                  ],
+                  "selection_rate": 0.2
+                },
+                {
+                  "n": 93,
+                  "tpr": 0.16666666666666666,
+                  "name": "G3",
+                  "interval": [
+                    0.053763440860215055,
+                    0.1827956989247312
+                  ],
+                  "positives": 30,
+                  "tpr_interval": [
+                    0.04935975609756098,
+                    0.33936781609195377
+                  ],
+                  "selection_rate": 0.10752688172043011
+                }
+              ],
+              "status": "Within tolerance",
+              "di_ratio": 0.5376344086021505,
+              "material": false,
+              "attribute": "group",
+              "di_interval": [
+                0.2302898998439126,
+                0.8495771039857062
+              ],
+              "four_fifths": true,
+              "dpd_interval": [
+                0.027544802867383516,
+                0.1885419618793587
+              ],
+              "eod_interval": [
+                0.08241550116550117,
+                0.4536726413186369
+              ],
+              "insufficient_groups": []
+            }
+          ],
+          "comparison": {
+            "size": 400,
+            "unusual": true,
+            "max_distance": 1.9107485863711582,
+            "median_distance": 1.7118635832007472
+          },
+          "flip_changed": false,
+          "material_gap": false,
+          "fairness_status": "Within tolerance"
+        }
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "71afd1ff-fb23-4ad8-9d76-ff76c883c272",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 25,
+      "type": "stage.started",
+      "stage": "judge",
+      "agent": "judge",
+      "ts": "2026-12-22T17:26:40.602+00:00",
+      "payload": {
+        "stage": "judge"
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "6c14f57f-15bc-47e2-8806-f46bfcf71674",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 26,
+      "type": "narration.completed",
+      "stage": "expert",
+      "agent": "expert",
+      "ts": "2026-12-22T17:26:40.610+00:00",
+      "payload": {
+        "text": "I examined 400 similar applicants. No tested substitution changed this ruling. Audit status: Within tolerance.",
+        "agent": "expert",
+        "source": "template",
+        "tokens": 0,
+        "validation": "disabled",
+        "word_count": 15
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "6c6e19fd-defb-4e01-b22f-e37c4eb40730",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 27,
+      "type": "stage.completed",
+      "stage": "judge",
+      "agent": "judge",
+      "ts": "2026-12-22T17:26:40.621+00:00",
+      "payload": {
+        "stage": "judge",
+        "duration_ms": 3,
+        "output_summary": {
+          "notes": [
+            "applicant_unusual"
+          ],
+          "meaning": "The examination cannot reach a reliable answer. See the reasons for what is missing or unstable.",
+          "reasons": [
+            "V8"
+          ],
+          "verdict": "INCONCLUSIVE",
+          "version": "1.0",
+          "inputs_used": {
+            "D": true,
+            "E": false,
+            "F": false,
+            "M": false,
+            "R": true,
+            "S": false,
+            "U": false
+          },
+          "meaning_key": "INCONCLUSIVE",
+          "rules_fired": [
+            {
+              "id": "V8",
+              "inputs": {
+                "D": true,
+                "E": false,
+                "F": false,
+                "M": false,
+                "R": true,
+                "S": false,
+                "U": false
+              },
+              "label_key": "attribution_low_credibility"
+            }
+          ]
+        }
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "960e3a2f-49bd-42b2-9a3f-a23ff7340e59",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 28,
+      "type": "narration.completed",
+      "stage": "judge",
+      "agent": "judge",
+      "ts": "2026-12-22T17:26:40.636+00:00",
+      "payload": {
+        "text": "Verdict: INCONCLUSIVE. Rules fired: V8. The examination cannot reach a reliable answer. See the reasons for what is missing or unstable.",
+        "agent": "judge",
+        "source": "template",
+        "tokens": 0,
+        "validation": "disabled",
+        "word_count": 21
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "b762de75-4503-46bd-9cc5-91557f577a28",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 29,
+      "type": "verdict.issued",
+      "stage": "judge",
+      "agent": "judge",
+      "ts": "2026-12-22T17:26:40.652+00:00",
+      "payload": {
+        "notes": [
+          "applicant_unusual"
+        ],
+        "meaning": "The examination cannot reach a reliable answer. See the reasons for what is missing or unstable.",
+        "reasons": [
+          "V8"
+        ],
+        "verdict": "INCONCLUSIVE",
+        "version": "1.0",
+        "inputs_used": {
+          "D": true,
+          "E": false,
+          "F": false,
+          "M": false,
+          "R": true,
+          "S": false,
+          "U": false
+        },
+        "meaning_key": "INCONCLUSIVE",
+        "rules_fired": [
+          {
+            "id": "V8",
+            "inputs": {
+              "D": true,
+              "E": false,
+              "F": false,
+              "M": false,
+              "R": true,
+              "S": false,
+              "U": false
+            },
+            "label_key": "attribution_low_credibility"
+          }
+        ]
+      },
+      "schema_version": 1
+    },
+    {
+      "id": "3a163725-207d-4195-aaae-665062668926",
+      "trial_id": "f04bf1aa-0a9e-4cda-a09d-a71218f66c03",
+      "case_id": "760c5ef4-b513-45de-b2fb-c5315ec69cb9",
+      "seq": 30,
+      "type": "trial.finished",
+      "stage": null,
+      "agent": "system",
+      "ts": "2026-12-22T17:26:40.659+00:00",
+      "payload": {
+        "status": "complete",
+        "duration_ms": 2140,
+        "stages_failed": [],
+        "stages_completed": [
+          "intake",
+          "ruling",
+          "prosecution",
+          "defense",
+          "expert",
+          "judge"
+        ]
+      },
+      "schema_version": 1
+    }
+  ],
+  "verdict": {
+    "notes": [
+      "applicant_unusual"
+    ],
+    "meaning": "The examination cannot reach a reliable answer. See the reasons for what is missing or unstable.",
+    "reasons": [
+      "V8"
+    ],
+    "verdict": "INCONCLUSIVE",
+    "version": "1.0",
+    "inputs_used": {
+      "D": true,
+      "E": false,
+      "F": false,
+      "M": false,
+      "R": true,
+      "S": false,
+      "U": false
+    },
+    "meaning_key": "INCONCLUSIVE",
+    "rules_fired": [
+      {
+        "id": "V8",
+        "inputs": {
+          "D": true,
+          "E": false,
+          "F": false,
+          "M": false,
+          "R": true,
+          "S": false,
+          "U": false
+        },
+        "label_key": "attribution_low_credibility"
+      }
+    ]
+  },
+  "created_at": "2026-12-22T17:26:38.129222+00:00",
+  "model": {
+    "id": "520e8e69-ea7b-5699-a529-dfb9bacbde7a",
+    "name": "exhibit-a-aware",
+    "stage": "production",
+    "version": "1.1.0",
+    "schema_hash": "e0e771e043776b7b3a1a24d86d0aa1a63bdd23fda308e01633d3efd2efd65b81"
+  }
+}

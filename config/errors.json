@@ -1,0 +1,158 @@
+{
+  "validation_failed": {
+    "status": 422,
+    "en": "Check the highlighted fields.",
+    "hi": "दिए गए मान जाँचें।",
+    "retryable": false
+  },
+  "csrf_failed": {
+    "status": 403,
+    "en": "Reload this page to verify the request.",
+    "hi": "पृष्ठ दोबारा खोलें।",
+    "retryable": false
+  },
+  "rate_limited": {
+    "status": 429,
+    "en": "Too many requests. Try again later.",
+    "hi": "कुछ देर बाद फिर प्रयास करें।",
+    "retryable": true
+  },
+  "case_locked": {
+    "status": 409,
+    "en": "This profile is locked. File an appeal.",
+    "hi": "प्रोफ़ाइल लॉक है। अपील करें।",
+    "retryable": false
+  },
+  "trial_in_progress": {
+    "status": 409,
+    "en": "A trial is already active. Open the case.",
+    "hi": "सुनवाई चल रही है।",
+    "retryable": false
+  },
+  "model_unavailable": {
+    "status": 409,
+    "en": "This model is unavailable. Select another model.",
+    "hi": "दूसरा मॉडल चुनें।",
+    "retryable": false
+  },
+  "idempotency_conflict": {
+    "status": 409,
+    "en": "This request key has already been used. Reload the record.",
+    "hi": "रिकॉर्ड फिर खोलें।",
+    "retryable": false
+  },
+  "immutable_feature": {
+    "status": 422,
+    "en": "Only actionable fields can change.",
+    "hi": "केवल परिवर्तन योग्य मान बदलें।",
+    "retryable": false
+  },
+  "implausible_profile": {
+    "status": 422,
+    "en": "Check the relationships between these values.",
+    "hi": "मानों का संबंध जाँचें।",
+    "retryable": false
+  },
+  "cancelled_by_owner": {
+    "status": 409,
+    "en": "Cancelled by the owner.",
+    "hi": "स्वामी ने रद्द किया।",
+    "retryable": false
+  },
+  "deadline_exceeded": {
+    "status": 504,
+    "en": "The trial exceeded its deadline.",
+    "hi": "समय समाप्त हुआ।",
+    "retryable": true
+  },
+  "judge_unavailable": {
+    "status": 503,
+    "en": "The Judge could not issue a verdict.",
+    "hi": "निर्णय उपलब्ध नहीं है।",
+    "retryable": true
+  },
+  "critical_stage_failed": {
+    "status": 503,
+    "en": "The ruling could not be issued.",
+    "hi": "मॉडल का निर्णय उपलब्ध नहीं है।",
+    "retryable": true
+  },
+  "token_used": {
+    "status": 401,
+    "en": "This link was already used. Request a new link.",
+    "hi": "नया लिंक माँगें।",
+    "retryable": false
+  },
+  "token_expired": {
+    "status": 401,
+    "en": "This link has expired. Request a new link.",
+    "hi": "लिंक की अवधि समाप्त हुई।",
+    "retryable": false
+  },
+  "not_found": {
+    "status": 404,
+    "en": "Record unavailable. Return to Docket.",
+    "hi": "रिकॉर्ड उपलब्ध नहीं है।",
+    "retryable": false
+  },
+  "unauthenticated": {
+    "status": 401,
+    "en": "Sign in to continue.",
+    "hi": "साइन इन करें।",
+    "retryable": false
+  },
+  "forbidden": {
+    "status": 403,
+    "en": "You do not have access.",
+    "hi": "अनुमति नहीं है।",
+    "retryable": false
+  },
+  "maintenance": {
+    "status": 503,
+    "en": "New writes are paused during maintenance.",
+    "hi": "रखरखाव जारी है।",
+    "retryable": true
+  },
+  "stage_timeout": {
+    "status": 504,
+    "en": "This examination timed out.",
+    "hi": "जाँच का समय समाप्त हुआ।",
+    "retryable": true
+  },
+  "fairness_unavailable": {
+    "status": 503,
+    "en": "The fairness audit could not finish.",
+    "hi": "निष्पक्षता की जाँच अधूरी है।",
+    "retryable": true
+  },
+  "attribution_unavailable": {
+    "status": 503,
+    "en": "The attribution could not be calculated.",
+    "hi": "व्याख्या उपलब्ध नहीं है।",
+    "retryable": true
+  },
+  "prosecution_unavailable": {
+    "status": 503,
+    "en": "Counterfactual search could not complete.",
+    "hi": "विकल्पों की खोज अधूरी है।",
+    "retryable": true
+  },
+  "snapshot_required": {
+    "status": 409,
+    "en": "Refresh the trial record.",
+    "hi": "सुनवाई फिर खोलें।",
+    "retryable": false
+  },
+  "internal_error": {
+    "status": 500,
+    "en": "The request failed. Try again.",
+    "hi": "पुनः प्रयास करें।",
+    "retryable": true
+  },
+  "export_unavailable": {
+    "status": 503,
+    "en": "Export unavailable. Use the HTML Case File or retry.",
+    "hi": "निर्यात उपलब्ध नहीं है।",
+    "retryable": true
+  }
+}

@@ -1,0 +1,40 @@
+x-python: &python
+  build:
+    context: .
+    dockerfile: infrastructure/api.Dockerfile
+  env_file: .env
+  environment:
+    DATABASE_URL: postgresql+asyncpg://postgres:${POSTGRES_PASSWORD}@db:5432/exhibit
+    REDIS_URL: redis://redis:6379
+  volumes:
+    - ./data:/srv/data:ro
+    - ./artifacts:/srv/artifacts:ro
+    - ./.local/mail:/srv/.local/mail
+  depends_on:
+    db: {condition: service_healthy}
+    redis: {condition: service_healthy}
+services:
+  migrate:
+    <<: *python
+    command: ["alembic", "-c", "apps/api/alembic.ini", "upgrade", "head"]
+  api:
+    <<: *python
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request;urllib.request.urlopen('http://localhost:8000/api/v1/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+  worker:
+    <<: *python
+    command: ["arq","app.workers.WorkerSettings"]
+    depends_on:
+      api: {condition: service_healthy}
+  web:
+    build:
+      context: .
+      dockerfile: infrastructure/web.Dockerfile
+    depends_on:
+      api: {condition: service_healthy}
+    ports: ["127.0.0.1:3000:3000"]

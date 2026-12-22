@@ -1,0 +1,28 @@
+<!doctype html><html lang="{{t.lang or 'en'}}"><meta charset="utf-8"><title>{{ t.number }} · Case File</title>
+<style>
+{% for f in fonts %}@font-face{font-family:f{{loop.index}};src:url(data:font/woff2;base64,{{f}})}{% endfor %}
+@page {size:A4;margin:1cm 1cm 1.6cm;@bottom-left{content:"{{t.number}} · Educational demo · Synthetic data · Not a real decision system";font:9pt sans-serif}@bottom-right{content:"Page " counter(page) " of " counter(pages);font:9pt sans-serif}}
+body{font:16px/1.55 f1,f2,sans-serif;color:#111;background:white;max-width:760px;margin:auto;padding:20px;overflow-wrap:anywhere}section{break-before:page}table{width:100%;border-collapse:collapse}th,td{padding:6px;text-align:left;border-bottom:1px solid #bbb}tr,h2,p{break-inside:avoid}h1{font-size:42px}h2{border-top:2px solid;padding-top:22px;break-after:avoid}strong{display:inline-block;padding:12px;border:2px solid}i{display:inline-block;background:#333;height:8px}small{font:12px monospace}
+</style><body>
+<small>EXHIBIT A / {{t.number}} / {{t.kind}} / {{t.created_at}}</small>
+<h1>Case File</h1><p>{{t.model.name}} · {{t.model.version}} · {{t.status or 'Shared'}}</p><strong>{{verdict}}</strong>
+<p><strong>Educational demo · synthetic data · not a real decision system</strong></p>
+{% if public %}<p>{{t.redaction}}</p>{% else %}<small>Trial {{t.id}}</small>{% endif %}
+<section><h2>Applicant record</h2><table>{% for k,v in t.profile.items() %}<tr><th>{{ k|replace('_',' ') }}</th><td>{{ v }}</td></tr>{% endfor %}</table></section>
+<section><h2>Ruling</h2>{% set r=out.ruling %}{% if public %}{{t.decision}}{% elif r %}
+<h3>{{r.decision}} · {{'%.1f'|format(100*r.probability)}}%</h3>
+<svg width="100%" viewBox="0 0 600 40"><path d="M0 20H600" stroke="#555"/><path d="M{{600*r.interval_low}} 20H{{600*r.interval_high}}" stroke="black" stroke-width="8"/><path d="M{{600*r.threshold}} 0V40" stroke="black" stroke-dasharray="4"/><circle cx="{{600*r.probability}}" cy="20" r="7" stroke="black" fill="white"/></svg>
+0–100% · 90% spread {{'%.1f'|format(100*r.interval_low)}}–{{'%.1f'|format(100*r.interval_high)}}% · Threshold {{100*r.threshold}}% · Uncertain {{r.uncertain}}{% else %}Ruling unavailable{% endif %}</section>
+{% if not public %}{% for k,title in [('prosecution','Prosecutor'),('defense','Defense'),('expert','Expert Witness'),('judge','Judge')] %}
+<section><h2>{{title}}</h2>{% set x=out[k] %}{% if not x %}Evidence unavailable{% elif k=='prosecution' %}
+<table>{% for path in x.counterfactuals %}<tr><td>{% for c in path.changes %}{{c.feature}} · {{c.old}} → {{c.new}}<br>{% endfor %}</td><td>{{'%.1f'|format(100*path.probability)}}%</td><td>Effort {{'%.1f'|format(path.effort)}}</td></tr>{% else %}No realistic path found in this search.{% endfor %}</table>
+{% elif k=='defense' %}<h3>SHAP · raw log-odds</h3>Base {{'%.4f'|format(x.shap.base)}} → final {{'%.4f'|format(x.shap.final)}}
+{% for row in x.shap.contributions %}<div>{{row.feature}} {{'%+.4f'|format(row.contribution)}} <i style="width:{{[300,row.contribution|abs*90]|min}}px"></i></div>{% endfor %}Other {{'%+.4f'|format(x.shap.other)}}
+<h3>LIME · local weights</h3>{% for row in x.lime.weights %}<div>{{row.feature}} {{'%+.4f'|format(row.weight)}} <i style="width:{{[300,row.weight|abs*800]|min}}px"></i></div>{% endfor %}
+{% elif k=='expert' %}{% for v in x.flip %}<div>{{v.attribute}} · flip {{v.changed}} · max Δ {{'%.3f'|format(v.max_probability_delta)}}</div>{% endfor %}
+<table><thead><tr><th>Attribute</th><th>Group</th><th>n</th><th>Selection</th></tr></thead>{% for a in x.groups %}{% for g in a.groups %}<tr><td>{{a.attribute}}</td><td>{{g.name}}</td><td>{{g.n}}</td><td>{{'%.1f%%'|format(100*g.selection_rate) if g.selection_rate is not none else 'Insufficient data'}}</td></tr>{% endfor %}{% endfor %}</table>
+{% else %}{{verdict}} · {{x.reasons|join(', ')}} · {{x.rules_fired[0].label_key|replace('_',' ')}}{% endif %}
+{% set n=t.narrations.get('prosecutor' if k=='prosecution' else k) %}{% if n %}<p>{{n.text}}</p><small>{{n.source}}</small>{% endif %}</section>{% endfor %}
+{% if t.appeals %}<section><h2>Appeals</h2>{% for a in t.appeals %}<p>{{a.created_at}} · {{a.status}} · {{a.verdict or 'Unavailable'}}</p>{% endfor %}</section>{% endif %}{% endif %}
+<section><h2>Limitations</h2><p>A verdict describes the ruling, not the applicant. The bootstrap spread cannot guarantee an outcome. A finite search may miss paths. Synthetic groups do not describe real populations.</p></section>
+<section><h2>Method reference</h2>Rules {{t.rules_version if public else t.rules.version}} · /method<p>Schema {{t.model.schema_hash}}</p></section></body></html>

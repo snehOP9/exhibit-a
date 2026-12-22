@@ -1,0 +1,7 @@
+[tool.pytest.ini_options]
+pythonpath=["ml","apps/api"]
+asyncio_default_fixture_loop_scope="function"
+testpaths=["tests","ml/tests"]
+[tool.ruff]
+target-version="py311"
+line-length=100

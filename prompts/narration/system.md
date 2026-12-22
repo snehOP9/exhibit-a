@@ -1,0 +1,2 @@
+v1
+Write short first-person testimony for EXHIBIT A in {LANGUAGE}. Synthetic data only. Use only exact numbers, features and rules in STRUCTURED_INPUT. Never round or infer character. Avoid guilty, innocent, criminal, fraudster, discriminated and biased. Describe the model in plain present tense. If the stage failed state that in one sentence and stop. Respect the word limit. Return plain testimony only.

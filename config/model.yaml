@@ -1,0 +1,23 @@
+{
+  "version": "1.1.0",
+  "threshold": 0.5,
+  "bootstrap": 50,
+  "patience": 50,
+  "n_estimators": 2000,
+  "params": {
+    "objective": "binary",
+    "metric": "binary_logloss",
+    "num_leaves": 31,
+    "learning_rate": 0.05,
+    "min_child_samples": 40,
+    "feature_fraction": 0.9,
+    "bagging_fraction": 0.8,
+    "bagging_freq": 1,
+    "lambda_l2": 1,
+    "seed": 42,
+    "verbosity": -1,
+    "num_threads": 3,
+    "force_col_wise": true,
+    "deterministic": true
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "version": "1.0",
+  "rules": [
+    {
+      "id": "V1",
+      "when": "S",
+      "reason": "critical_stage_failed",
+      "verdict": "INCONCLUSIVE"
+    },
+    {
+      "id": "V2",
+      "when": "F",
+      "reason": "decision_depends_on_sensitive_attribute",
+      "verdict": "OVERTURNED"
+    },
+    {
+      "id": "V3",
+      "when": "U",
+      "reason": "prediction_uncertain",
+      "verdict": "INCONCLUSIVE"
+    },
+    {
+      "id": "V4",
+      "when": "MD",
+      "reason": "material_gap_with_low_credibility_attribution",
+      "verdict": "INCONCLUSIVE"
+    },
+    {
+      "id": "V5",
+      "when": "M",
+      "reason": "material_fairness_gap",
+      "verdict": "OVERTURNED"
+    },
+    {
+      "id": "V6",
+      "when": "ED",
+      "reason": "audit_and_attribution_unavailable",
+      "verdict": "INCONCLUSIVE"
+    },
+    {
+      "id": "V7",
+      "when": "E",
+      "reason": "fairness_audit_unavailable",
+      "verdict": "INCONCLUSIVE"
+    },
+    {
+      "id": "V8",
+      "when": "D",
+      "reason": "attribution_low_credibility",
+      "verdict": "INCONCLUSIVE"
+    },
+    {
+      "id": "V9",
+      "when": "",
+      "reason": "no_rule_fired",
+      "verdict": "UPHELD"
+    }
+  ],
+  "meaning": {
+    "UPHELD": "The ruling survives this examination. No sensitive attribute changes it, no material fairness gap was found, and the explanation is credible.",
+    "OVERTURNED": "This ruling fails examination. It depends on a sensitive attribute or shows a material fairness gap. This is a finding about the model, not a decision about the applicant.",
+    "INCONCLUSIVE": "The examination cannot reach a reliable answer. See the reasons for what is missing or unstable."
+  },
+  "high": 0.7,
+  "moderate": 0.5,
+  "minimum": 50,
+  "material": 0.1,
+  "ratio": 0.8,
+  "k": 400,
+  "resamples": 500,
+  "sensitivity": 0.05,
+  "agreement_version": 1
+}
