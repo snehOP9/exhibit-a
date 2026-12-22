@@ -99,8 +99,9 @@ export default function Settings() {
           Data: (
             <div className="stack">
               <p>
-                Anonymous cases are deleted after 30 days. Account data remains
-                until you delete it.
+                {process.env.NEXT_PUBLIC_DEMO_END
+                  ? `Export your cases before the demo database expires on ${process.env.NEXT_PUBLIC_DEMO_END}. You can delete them sooner.`
+                  : "Anonymous cases are deleted after 30 days. Account data remains until you delete it."}
               </p>
               <a href={base + "/account/export"}>Export my data</a>
               <button className="danger" onClick={() => ask(true)}>
@@ -116,7 +117,6 @@ export default function Settings() {
             </div>
           ),
           Language: choice("lang", "Language", ["en", "hi"]),
-          Notifications: <p>Coming later</p>,
         }}
       />
       {del && (

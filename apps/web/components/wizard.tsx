@@ -522,7 +522,11 @@ function Form({
     <div className="wizard">
       {step === 1 && (
         <div className="banner">
-          {hi
+          {process.env.NEXT_PUBLIC_DEMO_END
+            ? hi
+              ? `केवल काल्पनिक जानकारी दें। डेमो का डेटा ${process.env.NEXT_PUBLIC_DEMO_END} से पहले डाउनलोड कर लें।`
+              : `Use fictional details only. Export your cases before the demo database expires on ${process.env.NEXT_PUBLIC_DEMO_END}.`
+            : hi
             ? "यह एक काल्पनिक ऋण परिदृश्य है। वास्तविक निजी जानकारी न दें। प्रोफ़ाइल 30 दिनों तक रखी जाती है।"
             : "This is a synthetic lending scenario. Do not enter real personal information. Profiles are kept for 30 days unless you delete them sooner."}
         </div>

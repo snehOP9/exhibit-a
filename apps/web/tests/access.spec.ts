@@ -39,7 +39,12 @@ test("public navigation, local preferences and research", async ({ page }) => {
   await page.goBack();
   await expect(verdict).toHaveValue("UPHELD");
   await page.goto("/admin");
-  await expect(page.getByLabel("Email", { exact: true })).toBeVisible();
+  if (process.env.EXPECT_ANONYMOUS_DEMO === "1") {
+    await expect(page.getByText(/Email sign-in is unavailable/)).toBeVisible();
+    await expect(page.getByLabel("Email", { exact: true })).toHaveCount(0);
+  } else {
+    await expect(page.getByLabel("Email", { exact: true })).toBeVisible();
+  }
 });
 test("keyboard and axe checks across both themes", async ({
   page,

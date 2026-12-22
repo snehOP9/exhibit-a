@@ -30,6 +30,8 @@ if ($Train) {
         .venv\Scripts\python.exe -m "exhibit_ml.$job"
         Assert-CommandSuccess
     }
+    .venv\Scripts\python.exe scripts/package_models.py
+    Assert-CommandSuccess
 }
 $modelVersion = (Get-Content -Raw -LiteralPath config/model.yaml | ConvertFrom-Json).version
 if (!(Test-Path "artifacts/exhibit-a-unaware/$modelVersion/card.json")) {throw 'Run scripts/start.ps1 -Train -Build to prepare model artifacts.'}

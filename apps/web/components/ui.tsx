@@ -227,11 +227,21 @@ export function Pending({
 }: {
   query: { error: unknown; refetch: () => unknown };
 }) {
+  const [slow, setSlow] = useState(false);
+  const hi = usePrefs((prefs) => prefs.lang === "hi");
+  useEffect(() => {
+    const timer = window.setTimeout(() => setSlow(true), 5000);
+    return () => window.clearTimeout(timer);
+  }, []);
   return query.error ? (
     <Issue error={query.error} retry={query.refetch} />
   ) : (
     <div className="skeleton" role="status">
-      Loading record…
+        {slow && process.env.NEXT_PUBLIC_DEMO_END
+          ? hi
+            ? "डेमो सर्वर शुरू हो रहा है। इसमें एक या दो मिनट लग सकते हैं।"
+            : "Waiting for the demo server. After a period of inactivity it can take a minute or two to start."
+          : hi ? "रिकॉर्ड लोड हो रहा है…" : "Loading record…"}
     </div>
   );
 }

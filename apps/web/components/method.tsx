@@ -292,8 +292,10 @@ const pages: Record<string, [string, ReactNode]> = {
         use hashed network identifiers. We use no advertising trackers.
       </p>
       <p>
-        Anonymous cases expire after 30 days. Account cases remain until
-        deletion. Delete individual cases in Docket or export and delete your
+        {process.env.NEXT_PUBLIC_DEMO_END
+          ? `This anonymous demo database expires on ${process.env.NEXT_PUBLIC_DEMO_END}. Export your research before then. Email sign-in and hosted narration are disabled.`
+          : "Anonymous cases expire after 30 days. Account cases remain until deletion."}{" "}
+        Delete individual cases in Docket or export and delete your
         data in Settings. Deletion removes the active record and public link.
         Copies already downloaded by others remain outside our control. Backup
         expiry depends on the deployment.

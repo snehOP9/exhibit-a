@@ -21,6 +21,7 @@ seed:
 train:
 	$(PYTHON) -m exhibit_ml.train
 	$(PYTHON) -m exhibit_ml.evaluate
+	$(PYTHON) scripts/package_models.py
 api:
 	$(BIN)/uvicorn app.main:app --no-access-log
 worker:
