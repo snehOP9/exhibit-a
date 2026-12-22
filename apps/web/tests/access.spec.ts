@@ -4,6 +4,7 @@ test("public navigation, local preferences and research", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
   await page.waitForLoadState("networkidle");
+  await expect(page.locator(".rulingRead h2")).toBeVisible();
   await page.keyboard.press("Control+k");
   await page.getByRole("combobox").fill("method");
   await page.keyboard.press("Enter");

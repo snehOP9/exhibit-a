@@ -167,7 +167,7 @@ function Playback({ data, hero = false }: { data: Data; hero?: boolean }) {
           <div className="rulingRead">
             <div>
               <small>Model ruling</small>
-              <h3>{pretty(r.decision)}</h3>
+              <h2>{pretty(r.decision)}</h2>
             </div>
             <div>
               <small>Approval probability</small>

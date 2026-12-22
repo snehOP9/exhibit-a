@@ -578,7 +578,7 @@ footer small {
 .rulingRead > div:last-child {
   text-align: right;
 }
-.rulingRead h3,
+.rulingRead h2,
 .rulingRead b {
   font-size: 32px;
   display: block;
@@ -995,7 +995,7 @@ caption {
   .calls .btn {
     width: 100%;
   }
-  .rulingRead h3,
+  .rulingRead h2,
   .rulingRead b {
     font-size: 26px;
   }
@@ -1147,7 +1147,7 @@ caption {
   .rulingRead small {
     letter-spacing: 0;
   }
-  .rulingRead h3,
+  .rulingRead h2,
   .rulingRead b {
     font-size: 25px;
   }
