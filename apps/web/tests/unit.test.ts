@@ -1,10 +1,23 @@
-import { describe, it, expect } from "vitest";
+import { describe, it, expect, vi } from "vitest";
+import { api } from "../lib/api";
 import { apply } from "../lib/stream";
 import { pct, num, signed } from "../lib/format";
 import en from "../messages/en.json";
 import hi from "../messages/hi.json";
 import { profile } from "../lib/schema";
 import { fields } from "../lib/config";
+
+it("never automatically resubmits a write after a gateway failure", async () => {
+  const send = vi.fn().mockResolvedValue(new Response("Unavailable", { status: 502 }));
+  vi.stubGlobal("document", { documentElement: { lang: "en" } });
+  vi.stubGlobal("fetch", send);
+  try {
+    await expect(api("/cases", {})).rejects.toMatchObject({ status: 502 });
+    expect(send).toHaveBeenCalledTimes(1);
+  } finally {
+    vi.unstubAllGlobals();
+  }
+});
 
 describe("evidence stream", () => {
   const state = {

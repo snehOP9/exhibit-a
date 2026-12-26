@@ -8,6 +8,7 @@ export class Failure extends Error {
   constructor(
     public data: Data,
     public wait = 0,
+    public status = 0,
   ) {
     super(data.detail || "Connection unavailable. Try again.");
   }
@@ -34,7 +35,8 @@ export async function api<T = Data>(
   const data = await res
     .json()
     .catch(() => ({ detail: "Request failed. Check your connection." }));
-  if (!res.ok) throw new Failure(data, Number(res.headers.get("Retry-After")));
+  if (!res.ok)
+    throw new Failure(data, Number(res.headers.get("Retry-After")), res.status);
   return data;
 }
 export function useData<T = Data>(path: string, staleTime = 30000) {
@@ -44,6 +46,17 @@ export function useData<T = Data>(path: string, staleTime = 30000) {
     queryFn: ({ signal }) => api<T>(path, undefined, "GET", undefined, signal),
     ...(path.startsWith("/public/cases/") ? { gcTime: 0 } : {}),
     staleTime,
-    retry: false,
+    // Only the GET query above retries gateway failures during a cold start.
+    retry: (attempt, error) =>
+      attempt < 5 &&
+      error instanceof Failure &&
+      [502, 503, 504].includes(error.status) &&
+      !error.data.code &&
+      !(error.wait > 45),
+    retryDelay: (attempt, error) =>
+      Math.max(
+        Math.min(3000 * 2 ** attempt, 45000),
+        error instanceof Failure && error.wait > 0 ? error.wait * 1000 : 0,
+      ),
   });
 }
