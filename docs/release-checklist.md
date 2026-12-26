@@ -1,11 +1,20 @@
 # Delivery evidence
 
+## 26 Dec 2026 · Public release checks
+
+- [x] Verified anonymous access to the GitHub repository, README, Vercel homepage and live health endpoint. The Python release test confirmed case isolation, a completed synthetic trial, resumed events, a 29,923-byte PDF and deletion.
+- [x] All five live Chromium tests passed on the public origin, including the anonymous sign-in restriction, both themes across six pages with axe, 320 px intake, nonce enforcement, evidence, share revocation, appeal and Case File. The deployed [web revision passed CI](https://github.com/snehOP9/exhibit-a/actions/runs/51126700626).
+- [x] All 30 golden profiles produced identical CLI output across two Windows runs and the Linux container. The earlier PostgreSQL restore rehearsal recovered migration 001, two registry entries, five cases, ten trials and 220 events with no ownership or event-count discrepancies. Only local data was restored.
+- [x] After the heading correction, the 22 Dec Lighthouse mobile homepage run scored 98 for performance and 100 for automated accessibility. LCP was 1.18 seconds, CLS was zero and total blocking time was 147 ms.
+- [ ] Lighthouse measured 216,471 bytes of script transfer. This exceeds the 150 KB landing budget. Trial-room field INP, a full accessibility review and native Hindi review remain outstanding.
+- [ ] Daily availability checks through 5 Jan 2027 sample the demo. They cannot establish continuous uptime. The hosted database expires on 21 Jan 2027.
+
 ## 22 Dec 2026 · Anonymous demo with model 1.1.0
 
 - [x] Changed the generator shift from 0.35 to 0.50. With seed 42 and 60,000 rows, the injected gap is 8.85 percentage points and the approval rate is 38.12%. Retrained both models and their bootstraps, checked the bundle and refreshed the recorded trial.
 - [x] Production Next build, ESLint, Ruff, six Vitest tests and 14 Python tests passed. API tests exercised Linux PDF rendering, isolation, replay, two appeal modes and revocation. The local API and embedded worker ran under a 512 MiB Docker memory limit.
 - [x] Playwright passed 13 checks across Chromium, Firefox and WebKit. Only Chromium runs the two-theme axe check. [GitHub Actions](https://github.com/snehOP9/exhibit-a/actions/runs/51123411419) passed for the first release commit.
-- [ ] Native Hindi review, production mail, complete accessibility and performance audits, restore rehearsal and 14 days of observed soak remain outstanding. Public hosting is limited to a synthetic demo.
+- [ ] Production mail and hosted narration remain disabled on the free demo.
 
 ## 22 Dec 2026 · Phase 0 compatibility report
 

@@ -1,0 +1,58 @@
+{
+  "name": "Exhibit A",
+  "environment": "public synthetic demo",
+  "web": {
+    "url": "https://exhibit-a-snehraunak.vercel.app",
+    "revision": "580972357ce8d83717f0e7d1b62b6cad09582116",
+    "ci": "https://github.com/snehOP9/exhibit-a/actions/runs/51126700626"
+  },
+  "api": {
+    "health": "https://exhibit-a-snehraunak.vercel.app/api/v1/health",
+    "revision": "20b9cf9bf1b557200b0abd7e4ecd0aa53511d67f",
+    "alembic": "001",
+    "postgres": 16,
+    "database_expires": "2027-01-21"
+  },
+  "models": {
+    "exhibit-a-aware": {
+      "version": "1.1.0",
+      "model_sha256": "d6a552efaf12d3bd95050036fd6acf5d2f58e65d761d94581d3e5a18b2b87647",
+      "schema_hash": "e0e771e043776b7b3a1a24d86d0aa1a63bdd23fda308e01633d3efd2efd65b81",
+      "checksums_sha256": "a60b90d85ba674134391ce4fe9bc95d45f2ed8e9781125eb9e6dd8a199cd9d16"
+    },
+    "exhibit-a-unaware": {
+      "version": "1.1.0",
+      "model_sha256": "df6804ca3caf17aac7a40b0efe7f22b379822c34a77699192a7691758e50b05f",
+      "schema_hash": "e0e771e043776b7b3a1a24d86d0aa1a63bdd23fda308e01633d3efd2efd65b81",
+      "checksums_sha256": "2e6b678c0a19dca3898778c2476129173c3a84a878ebe818f844bcee071f47a3"
+    }
+  },
+  "sha256": {
+    "apps/web/package-lock.json": "dca73fafdd21da7a7d7d07a2cbf34232f397268fea3e9714e7a8e2015feb6d4d",
+    "requirements.lock": "6bbf3330a5971c1e4bc9ea1121d4acd9c61053cb2348fc058058aa082b7d7ae7",
+    "infrastructure-linux.txt": "4a353370e45391c12725cd0b28594ff28c786021c33a4e3403421be817f50706",
+    "release/models.tar.gz": "7144c008117c0bdef9c273dceb53fa7ae35268e7be56a1f4a67d9bc70e78b7e7",
+    "tests/golden/profiles.json": "57e3024d582bc1c58d923f8ebd3acc6d561f28eb8c2d3ad54555889f2929f15c",
+    "config/feature_schema.yaml": "c03614464fadd169bfc63f21ea0eb429b1baf623e58874f02bc2c69cf24be14f",
+    "config/model.yaml": "e13997c90616678a5f3640c1f23116becca8cc049c88129b3f3654f799820698",
+    "config/generator.yaml": "b1b0b620416c9873ddd1f0414e595c9ca6cb4802ced38fd3ba55831272e98ebd",
+    "config/rules.yaml": "032c7ae19a3a675337cd65d247aacb58c01b40ea6c1cff91d4bd53e444a9316f"
+  },
+  "evidence": {
+    "checklist": "docs/release-checklist.md",
+    "lighthouse": {
+      "date": "2026-12-22T17:45:08.826Z",
+      "route": "/",
+      "device": "mobile",
+      "performance": 0.98,
+      "accessibility": 1,
+      "lcp_ms": 1181.689,
+      "cls": 0,
+      "script_transfer_bytes": 216471
+    },
+    "golden_profiles": 30,
+    "live_check_date": "2026-12-26",
+    "live_chromium_passed": 5,
+    "live_api_smoke": "passed"
+  }
+}
