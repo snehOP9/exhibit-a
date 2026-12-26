@@ -3,8 +3,8 @@
   "environment": "public synthetic demo",
   "web": {
     "url": "https://exhibit-a-snehraunak.vercel.app",
-    "revision": "580972357ce8d83717f0e7d1b62b6cad09582116",
-    "ci": "https://github.com/snehOP9/exhibit-a/actions/runs/51126700626"
+    "revision": "d4fbf5d59af18b886d778e546fd6d17df6a516f3",
+    "ci": "https://github.com/snehOP9/exhibit-a/actions/runs/51926715406"
   },
   "api": {
     "health": "https://exhibit-a-snehraunak.vercel.app/api/v1/health",
@@ -41,6 +41,7 @@
   "evidence": {
     "checklist": "docs/release-checklist.md",
     "lighthouse": {
+      "revision": "580972357ce8d83717f0e7d1b62b6cad09582116",
       "date": "2026-12-22T17:45:08.826Z",
       "route": "/",
       "device": "mobile",
@@ -52,7 +53,8 @@
     },
     "golden_profiles": 30,
     "live_check_date": "2026-12-26",
-    "live_chromium_passed": 5,
+    "live_chromium_before_gateway_change": 5,
+    "live_chromium_after_gateway_change": 3,
     "live_api_smoke": "passed"
   }
 }

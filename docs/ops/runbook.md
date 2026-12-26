@@ -9,6 +9,8 @@
 
 ## Triage and rollback
 
+Anonymous demo checks run daily through 5 January 2027. Record initial failures as well as the time to recover. The browser retries GET queries with unstructured gateway errors (502, 503 or 504) after 3, 6, 12, 24 and 45 seconds. A longer numeric Retry-After can extend each wait up to 45 seconds. A value over 45 seconds stops automatic retries. Writes, access denials and structured application errors stay outside that policy.
+
 For a slow first request, inspect the Render deploy state and allow the free instance to wake. Compare direct and proxied health responses. If only the latter fails, verify API_ORIGIN at web build time. For a rejected write, check the exact origin and session cookie. For stalled trials, check queue connectivity, worker status, memory and outstanding jobs. Redact request data before sharing logs.
 
 For a web regression, promote the previous working deployment. For an API regression, pause new trials and redeploy the previous compatible image with its matching model bundle. Check the recorded Alembic revision against the older code first. Never run a destructive migration against the live database to force compatibility. Restore an available logical backup into an isolated instance and verify ownership, model version, event order and revocations before switching. If no compatible snapshot exists, leave writes disabled and prepare a forward fix.

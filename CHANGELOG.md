@@ -4,6 +4,7 @@
 
 - Published the repository, code license, synthetic data terms and release verification results.
 - Added a reproducible walkthrough and documented the demo hosting limits.
+- Added bounded retries for gateway failures during cold starts and automated checks for recovery, access denials and failed writes.
 
 ## 2026-12-22
 
